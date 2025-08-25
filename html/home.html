@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Payoo Bank</title>
+  <!-- daisyui cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <!-- tailwind cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- css link -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-[#f4f5f7] h-[100vh] font-outfit">
+  <header class="w-[420px] mx-auto bg-[#fff] rounded-b-3xl pb-6">
+
+    <!-- navbar -->
+    <nav class="flex justify-between items-center py-[18px] px-6 border-y border-[#0808081A]">
+      <div class="left-area flex items-center gap-2">
+        <div class="logo w-[50px] h-[48px]">
+           <img class="w-full" src="../payoo.png" alt="">
+        </div>
+        <div class="balance">
+           <span class="font-extrabold text-[#080808e6]">$</span><span class="font-extrabold text-[#080808e6]" id="available-balance">45000</span>
+           <p class="text-sm text-[#08080880]">Available Balance</p>
+        </div>
+      </div>
+      <div class="right-area">
+        <button class="btn py-[10px] px-3 rounded-lg border-[#0808081A] bg-[##0808081A] text-[#08080880] text-sm font-normal">
+          <span class="w-5 h-5"><img class="w-full h-full" src="../assets/logout.png" alt="logout"></span>
+          Log Out
+        </button>
+      </div>
+    </nav> <!-- navbar -->
+    
+    <!-- menu-area -->
+    <section class="menu px-6 mt-8">
+      <!-- menu-content -->
+       <div class="menu-content">
+         <h2 class="text-2xl leading-[30px] text-[#080808] mb-3">🔥 Welcome to Payooo!</h2>
+         <p class="text-[#08080880] text-base leading-[26px] mb-6">Enjoy easy and convenient financial services with us. Cashout charge is low and</p>
+       </div> <!-- menu-content -->
+       
+      <!-- main-menu -->
+       <div class="main-menu grid grid-cols-3 gap-4">
+
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="add-money-btn">
+          <img src="../assets/wallet1.png" alt="add-money-btn">
+          <p>Add Money</p>
+         </div>
+
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="cashout-btn">
+          <img src="../assets/send1.png" alt="cashout">
+          <p>Cashout</p>
+         </div>
+
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="send-money-btn">
+          <img src="../assets/money1.png" alt="send-money">
+          <p>Send Money</p>
+         </div>
+
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="bonus-btn">
+           <img src="../assets/bonus1.png" alt="bonus">
+           <p>Get Bonus</p>
+         </div>
+
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="bill-btn">
+          <img src="../assets/purse1.png" alt="bill">
+          <p>Pay Bill</p>
+         </div>
+         
+         <div class="border-[#0808081a] border rounded-xl py-5 flex flex-col gap-2 items-center justify-center" id="transaction-btn">
+           <img src="../assets/transaction1.png" alt="transection">
+           <p>Transactions</p>
+         </div>
+       </div> <!-- main-menu -->
+
+    </section> <!-- menu-area -->
+
+  </header>
+</body>
+</html>

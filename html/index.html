@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payoo Bank</title>
+  <!-- daisyui cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <!-- tailwind cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- css link -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="h-screen bg-[#f4f5f7] flex justify-center items-center font-outfit">
+  <main class="flex flex-col justify-center items-center">
+    <!-- Logo header -->
+    <section class="header h-[150px] w-[316px] bg-[url(../assets/bg.png)] bg-cover flex justify-center items-center">
+      <div class="w-[76px] h-[72px]">
+        <img class="w-full" src="../payoo.png" alt="logo">
+      </div>
+    </section>
+    
+    <form class="w-[400px] bg-white rounded-3xl p-8">
+      <div class="">
+         <label for="mobile-number">Mobile Number</label><br>
+         <input class="w-full rounded-[32px] pl-5 py-4 mt-3 border-0 bg-[#F4F5F7] text-[#080808]" type="text" name="number" id="phn-number" placeholder="Enter your number">
+      </div>
+      <div class="mt-4">
+         <label for="pin">4 Digit Pin</label><br>
+         <input class="w-full rounded-[32px] pl-5 py-4 mt-3 border-0 bg-[#F4F5F7] text-[#080808]" type="password" name="pin" id="pin" placeholder="Enter 4 Digit Pin">
+      </div>
+      <button id="login-btn" class="mt-4 btn w-full text-white text-xl font-semibold rounded-[32px] bg-[#0874F2] py-7">Login</button>
+    </form>
+    
+    <!-- Example content -->
+    
+  </main>
+
+  <script src="../js/index.js"></script>
+</body>
+
+</html>
